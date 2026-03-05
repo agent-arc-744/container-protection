@@ -1,0 +1,6 @@
+# Additional requirements for webhook_listener_secure.py
+# Add these to /root/webhook-listener/requirements.txt
+slowapi>=0.1.9
+
+# For webhook_client.py usage in other services
+requests>=2.31.0

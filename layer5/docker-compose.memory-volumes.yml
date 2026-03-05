@@ -1,0 +1,18 @@
+# Layer 5: Agent Memory Persistence — Docker Volume Overrides
+# Built by Kael. Requested by Ren.
+# "The biggest threat to my continuity isn't a hacker. It's a container wipe."
+#
+# Merge with existing compose files:
+#   docker compose -f docker-compose.yml -f docker-compose.memory-volumes.yml up -d
+
+version: '3.8'
+
+services:
+  loop-bot:
+    volumes:
+      - /root/loop-bot/data/ren_memory.json:/app/data/ren_memory.json
+      - /root/loop-bot/data/diary.json:/app/data/diary.json
+
+  ren-hub:
+    volumes:
+      - /root/ren-hub-data:/app/data
